@@ -1,0 +1,119 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='640' viewBox='0 0 1200 640' role='img' aria-label='Frequency versus time for the LFM, GS, PCM and CFM pings'>
+<rect width='1200' height='640' rx='18' fill='#FFFFFF' stroke='#E8ECE9'/>
+<rect x='30' y='24' width='560' height='286' rx='12' fill='#FFFFFF' stroke='#E8ECE9'/>
+<text x='48' y='54' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='17' font-weight='700' fill='#20262D' text-anchor='start'>LFM · Linear Frequency Modulation</text>
+<text x='48' y='74' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='13' font-weight='400' fill='#727C83' text-anchor='start'>1000 → 4000 Hz, straight line, 180 ms</text>
+<line x1='94' y1='270.0' x2='568' y2='270.0' stroke='#E8ECE9'/>
+<text x='86' y='274.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>0 kHz</text>
+<line x1='94' y1='225.0' x2='568' y2='225.0' stroke='#E8ECE9'/>
+<text x='86' y='229.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>1 kHz</text>
+<line x1='94' y1='180.0' x2='568' y2='180.0' stroke='#E8ECE9'/>
+<text x='86' y='184.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>2 kHz</text>
+<line x1='94' y1='135.0' x2='568' y2='135.0' stroke='#E8ECE9'/>
+<text x='86' y='139.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>3 kHz</text>
+<line x1='94' y1='90.0' x2='568' y2='90.0' stroke='#E8ECE9'/>
+<text x='86' y='94.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>4 kHz</text>
+<text x='94.0' y='288' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>0</text>
+<text x='212.5' y='288' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>45</text>
+<text x='331.0' y='288' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>90</text>
+<text x='449.5' y='288' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>135</text>
+<text x='568.0' y='288' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>180</text>
+<text x='568' y='303' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>time (ms)</text>
+<polyline points='94.0,225.0 96.6,224.2 99.3,223.5 101.9,222.8 104.5,222.0 107.2,221.2 109.8,220.5 112.4,219.8 115.1,219.0 117.7,218.2 120.3,217.5 123.0,216.8 125.6,216.0 128.2,215.2 130.9,214.5 133.5,213.8 136.1,213.0 138.8,212.2 141.4,211.5 144.0,210.8 146.7,210.0 149.3,209.2 151.9,208.5 154.6,207.8 157.2,207.0 159.8,206.2 162.5,205.5 165.1,204.8 167.7,204.0 170.4,203.2 173.0,202.5 175.6,201.8 178.3,201.0 180.9,200.2 183.5,199.5 186.2,198.8 188.8,198.0 191.4,197.2 194.1,196.5 196.7,195.8 199.3,195.0 202.0,194.2 204.6,193.5 207.2,192.8 209.9,192.0 212.5,191.2 215.1,190.5 217.8,189.8 220.4,189.0 223.0,188.2 225.7,187.5 228.3,186.8 230.9,186.0 233.6,185.2 236.2,184.5 238.8,183.8 241.5,183.0 244.1,182.2 246.7,181.5 249.4,180.8 252.0,180.0 254.6,179.2 257.3,178.5 259.9,177.8 262.5,177.0 265.2,176.2 267.8,175.5 270.4,174.8 273.1,174.0 275.7,173.2 278.3,172.5 281.0,171.8 283.6,171.0 286.2,170.2 288.9,169.5 291.5,168.8 294.1,168.0 296.8,167.2 299.4,166.5 302.0,165.8 304.7,165.0 307.3,164.2 309.9,163.5 312.6,162.8 315.2,162.0 317.8,161.2 320.5,160.5 323.1,159.8 325.7,159.0 328.4,158.2 331.0,157.5 333.6,156.8 336.3,156.0 338.9,155.2 341.5,154.5 344.2,153.8 346.8,153.0 349.4,152.2 352.1,151.5 354.7,150.8 357.3,150.0 360.0,149.2 362.6,148.5 365.2,147.8 367.9,147.0 370.5,146.2 373.1,145.5 375.8,144.8 378.4,144.0 381.0,143.2 383.7,142.5 386.3,141.8 388.9,141.0 391.6,140.3 394.2,139.5 396.8,138.8 399.5,138.0 402.1,137.2 404.7,136.5 407.4,135.8 410.0,135.0 412.6,134.2 415.3,133.5 417.9,132.8 420.5,132.0 423.2,131.2 425.8,130.5 428.4,129.8 431.1,129.0 433.7,128.2 436.3,127.5 439.0,126.8 441.6,126.0 444.2,125.2 446.9,124.5 449.5,123.8 452.1,123.0 454.8,122.2 457.4,121.5 460.0,120.8 462.7,120.0 465.3,119.2 467.9,118.5 470.6,117.8 473.2,117.0 475.8,116.2 478.5,115.5 481.1,114.8 483.7,114.0 486.4,113.2 489.0,112.5 491.6,111.8 494.3,111.0 496.9,110.2 499.5,109.5 502.2,108.8 504.8,108.0 507.4,107.2 510.1,106.5 512.7,105.8 515.3,105.0 518.0,104.2 520.6,103.5 523.2,102.8 525.9,102.0 528.5,101.2 531.1,100.5 533.8,99.8 536.4,99.0 539.0,98.2 541.7,97.5 544.3,96.8 546.9,96.0 549.6,95.2 552.2,94.5 554.8,93.8 557.5,93.0 560.1,92.2 562.7,91.5 565.4,90.8 568.0,90.0' fill='none' stroke='#5FB585' stroke-width='3.5' stroke-linejoin='round' stroke-dasharray='3000'><animate attributeName='stroke-dashoffset' values='3000;0;0' keyTimes='0;0.75;1' dur='6s' repeatCount='indefinite'/></polyline>
+<rect x='610' y='24' width='560' height='286' rx='12' fill='#FFFFFF' stroke='#E8ECE9'/>
+<text x='628' y='54' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='17' font-weight='700' fill='#20262D' text-anchor='start'>GS · Geometric Sweep</text>
+<text x='628' y='74' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='13' font-weight='400' fill='#727C83' text-anchor='start'>4000 → 500 Hz, constant ratio per ms, 180 ms</text>
+<line x1='674' y1='270.0' x2='1148' y2='270.0' stroke='#E8ECE9'/>
+<text x='666' y='274.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>0 kHz</text>
+<line x1='674' y1='225.0' x2='1148' y2='225.0' stroke='#E8ECE9'/>
+<text x='666' y='229.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>1 kHz</text>
+<line x1='674' y1='180.0' x2='1148' y2='180.0' stroke='#E8ECE9'/>
+<text x='666' y='184.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>2 kHz</text>
+<line x1='674' y1='135.0' x2='1148' y2='135.0' stroke='#E8ECE9'/>
+<text x='666' y='139.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>3 kHz</text>
+<line x1='674' y1='90.0' x2='1148' y2='90.0' stroke='#E8ECE9'/>
+<text x='666' y='94.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>4 kHz</text>
+<text x='674.0' y='288' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>0</text>
+<text x='792.5' y='288' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>45</text>
+<text x='911.0' y='288' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>90</text>
+<text x='1029.5' y='288' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>135</text>
+<text x='1148.0' y='288' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>180</text>
+<text x='1148' y='303' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>time (ms)</text>
+<polyline points='674.0,90.0 676.6,92.1 679.3,94.1 681.9,96.1 684.5,98.1 687.2,100.1 689.8,102.1 692.4,104.0 695.1,105.9 697.7,107.8 700.3,109.6 703.0,111.5 705.6,113.3 708.2,115.1 710.9,116.9 713.5,118.6 716.1,120.4 718.8,122.1 721.4,123.8 724.0,125.5 726.7,127.1 729.3,128.8 731.9,130.4 734.6,132.0 737.2,133.6 739.8,135.2 742.5,136.7 745.1,138.2 747.7,139.7 750.4,141.2 753.0,142.7 755.6,144.2 758.3,145.6 760.9,147.1 763.5,148.5 766.2,149.9 768.8,151.2 771.4,152.6 774.1,154.0 776.7,155.3 779.3,156.6 782.0,157.9 784.6,159.2 787.2,160.5 789.9,161.7 792.5,163.0 795.1,164.2 797.8,165.4 800.4,166.6 803.0,167.8 805.7,169.0 808.3,170.1 810.9,171.3 813.6,172.4 816.2,173.5 818.8,174.6 821.5,175.7 824.1,176.8 826.7,177.9 829.4,179.0 832.0,180.0 834.6,181.0 837.3,182.1 839.9,183.1 842.5,184.1 845.2,185.1 847.8,186.0 850.4,187.0 853.1,187.9 855.7,188.9 858.3,189.8 861.0,190.7 863.6,191.7 866.2,192.6 868.9,193.4 871.5,194.3 874.1,195.2 876.8,196.0 879.4,196.9 882.0,197.7 884.7,198.6 887.3,199.4 889.9,200.2 892.6,201.0 895.2,201.8 897.8,202.6 900.5,203.4 903.1,204.1 905.7,204.9 908.4,205.6 911.0,206.4 913.6,207.1 916.3,207.8 918.9,208.5 921.5,209.2 924.2,209.9 926.8,210.6 929.4,211.3 932.1,212.0 934.7,212.6 937.3,213.3 940.0,214.0 942.6,214.6 945.2,215.2 947.9,215.9 950.5,216.5 953.1,217.1 955.8,217.7 958.4,218.3 961.0,218.9 963.7,219.5 966.3,220.1 968.9,220.6 971.6,221.2 974.2,221.8 976.8,222.3 979.5,222.9 982.1,223.4 984.7,223.9 987.4,224.5 990.0,225.0 992.6,225.5 995.3,226.0 997.9,226.5 1000.5,227.0 1003.2,227.5 1005.8,228.0 1008.4,228.5 1011.1,229.0 1013.7,229.4 1016.3,229.9 1019.0,230.4 1021.6,230.8 1024.2,231.3 1026.9,231.7 1029.5,232.2 1032.1,232.6 1034.8,233.0 1037.4,233.4 1040.0,233.9 1042.7,234.3 1045.3,234.7 1047.9,235.1 1050.6,235.5 1053.2,235.9 1055.8,236.3 1058.5,236.7 1061.1,237.1 1063.7,237.4 1066.4,237.8 1069.0,238.2 1071.6,238.5 1074.3,238.9 1076.9,239.3 1079.5,239.6 1082.2,240.0 1084.8,240.3 1087.4,240.7 1090.1,241.0 1092.7,241.3 1095.3,241.7 1098.0,242.0 1100.6,242.3 1103.2,242.6 1105.9,242.9 1108.5,243.2 1111.1,243.6 1113.8,243.9 1116.4,244.2 1119.0,244.5 1121.7,244.7 1124.3,245.0 1126.9,245.3 1129.6,245.6 1132.2,245.9 1134.8,246.2 1137.5,246.4 1140.1,246.7 1142.7,247.0 1145.4,247.2 1148.0,247.5' fill='none' stroke='#D9849F' stroke-width='3.5' stroke-linejoin='round' stroke-dasharray='3000'><animate attributeName='stroke-dashoffset' values='3000;0;0' keyTimes='0;0.75;1' dur='6s' repeatCount='indefinite'/></polyline>
+<rect x='30' y='328' width='560' height='286' rx='12' fill='#FFFFFF' stroke='#E8ECE9'/>
+<text x='48' y='358' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='17' font-weight='700' fill='#20262D' text-anchor='start'>PCM · Phase-Coded (Barker-13)</text>
+<text x='48' y='378' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='13' font-weight='400' fill='#727C83' text-anchor='start'>2 kHz carrier, 13 chips of 13.5 ms; dashed = phase flip</text>
+<line x1='94' y1='574.0' x2='568' y2='574.0' stroke='#E8ECE9'/>
+<text x='86' y='578.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>0 kHz</text>
+<line x1='94' y1='529.0' x2='568' y2='529.0' stroke='#E8ECE9'/>
+<text x='86' y='533.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>1 kHz</text>
+<line x1='94' y1='484.0' x2='568' y2='484.0' stroke='#E8ECE9'/>
+<text x='86' y='488.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>2 kHz</text>
+<line x1='94' y1='439.0' x2='568' y2='439.0' stroke='#E8ECE9'/>
+<text x='86' y='443.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>3 kHz</text>
+<line x1='94' y1='394.0' x2='568' y2='394.0' stroke='#E8ECE9'/>
+<text x='86' y='398.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>4 kHz</text>
+<text x='94.0' y='592' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>0</text>
+<text x='212.5' y='592' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>45</text>
+<text x='331.0' y='592' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>90</text>
+<text x='449.5' y='592' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>135</text>
+<text x='568.0' y='592' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>180</text>
+<text x='568' y='607' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>time (ms)</text>
+<polyline points='94.0,484.0 556.1,484.0' fill='none' stroke='#5FB585' stroke-width='3.5' stroke-linejoin='round' stroke-dasharray='3000'><animate attributeName='stroke-dashoffset' values='3000;0;0' keyTimes='0;0.75;1' dur='6s' repeatCount='indefinite'/></polyline>
+<line x1='271.8' y1='394' x2='271.8' y2='574' stroke='#E9AFC2' stroke-dasharray='4 4'/>
+<line x1='342.9' y1='394' x2='342.9' y2='574' stroke='#E9AFC2' stroke-dasharray='4 4'/>
+<line x1='413.9' y1='394' x2='413.9' y2='574' stroke='#E9AFC2' stroke-dasharray='4 4'/>
+<line x1='449.5' y1='394' x2='449.5' y2='574' stroke='#E9AFC2' stroke-dasharray='4 4'/>
+<line x1='485.1' y1='394' x2='485.1' y2='574' stroke='#E9AFC2' stroke-dasharray='4 4'/>
+<line x1='520.6' y1='394' x2='520.6' y2='574' stroke='#E9AFC2' stroke-dasharray='4 4'/>
+<text x='111.775' y='472.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' font-weight='700' fill='#20262D' text-anchor='middle'>+</text>
+<text x='147.325' y='472.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' font-weight='700' fill='#20262D' text-anchor='middle'>+</text>
+<text x='182.875' y='472.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' font-weight='700' fill='#20262D' text-anchor='middle'>+</text>
+<text x='218.425' y='472.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' font-weight='700' fill='#20262D' text-anchor='middle'>+</text>
+<text x='253.975' y='472.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' font-weight='700' fill='#20262D' text-anchor='middle'>+</text>
+<text x='289.525' y='472.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' font-weight='700' fill='#20262D' text-anchor='middle'>−</text>
+<text x='325.075' y='472.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' font-weight='700' fill='#20262D' text-anchor='middle'>−</text>
+<text x='360.625' y='472.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' font-weight='700' fill='#20262D' text-anchor='middle'>+</text>
+<text x='396.175' y='472.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' font-weight='700' fill='#20262D' text-anchor='middle'>+</text>
+<text x='431.725' y='472.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' font-weight='700' fill='#20262D' text-anchor='middle'>−</text>
+<text x='467.275' y='472.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' font-weight='700' fill='#20262D' text-anchor='middle'>+</text>
+<text x='502.825' y='472.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' font-weight='700' fill='#20262D' text-anchor='middle'>−</text>
+<text x='538.375' y='472.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='14' font-weight='700' fill='#20262D' text-anchor='middle'>+</text>
+<rect x='610' y='328' width='560' height='286' rx='12' fill='#FFFFFF' stroke='#E8ECE9'/>
+<text x='628' y='358' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='17' font-weight='700' fill='#20262D' text-anchor='start'>CFM · Chaotic Frequency Modulation</text>
+<text x='628' y='378' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='13' font-weight='400' fill='#727C83' text-anchor='start'>logistic map r = 3.99, 18 hops of 10 ms, 800–3500 Hz</text>
+<line x1='674' y1='574.0' x2='1148' y2='574.0' stroke='#E8ECE9'/>
+<text x='666' y='578.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>0 kHz</text>
+<line x1='674' y1='529.0' x2='1148' y2='529.0' stroke='#E8ECE9'/>
+<text x='666' y='533.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>1 kHz</text>
+<line x1='674' y1='484.0' x2='1148' y2='484.0' stroke='#E8ECE9'/>
+<text x='666' y='488.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>2 kHz</text>
+<line x1='674' y1='439.0' x2='1148' y2='439.0' stroke='#E8ECE9'/>
+<text x='666' y='443.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>3 kHz</text>
+<line x1='674' y1='394.0' x2='1148' y2='394.0' stroke='#E8ECE9'/>
+<text x='666' y='398.0' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>4 kHz</text>
+<text x='674.0' y='592' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>0</text>
+<text x='792.5' y='592' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>45</text>
+<text x='911.0' y='592' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>90</text>
+<text x='1029.5' y='592' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>135</text>
+<text x='1148.0' y='592' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='middle'>180</text>
+<text x='1148' y='607' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='400' fill='#727C83' text-anchor='end'>time (ms)</text>
+<line x1='674.0' y1='433.5' x2='700.3' y2='433.5' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.042;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='700.3' y1='479.5' x2='726.7' y2='479.5' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.083;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='726.7' y1='417.0' x2='753.0' y2='417.0' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.125;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='753.0' y1='536.1' x2='779.3' y2='536.1' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.167;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='779.3' y1='530.6' x2='805.7' y2='530.6' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.208;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='805.7' y1='510.3' x2='832.0' y2='510.3' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.250;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='832.0' y1='452.6' x2='858.3' y2='452.6' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.292;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='858.3' y1='436.7' x2='884.7' y2='436.7' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.333;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='884.7' y1='470.7' x2='911.0' y2='470.7' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.375;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='911.0' y1='418.2' x2='937.3' y2='418.2' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.417;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='937.3' y1='531.3' x2='963.7' y2='531.3' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.458;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='963.7' y1='512.8' x2='990.0' y2='512.8' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.500;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='990.0' y1='458.4' x2='1016.3' y2='458.4' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.542;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='1016.3' y1='428.5' x2='1042.7' y2='428.5' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.583;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='1042.7' y1='494.9' x2='1069.0' y2='494.9' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.625;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='1069.0' y1='427.0' x2='1095.3' y2='427.0' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.667;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='1095.3' y1='499.7' x2='1121.7' y2='499.7' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.708;1' dur='6s' repeatCount='indefinite'/></line>
+<line x1='1121.7' y1='433.4' x2='1148.0' y2='433.4' stroke='#D9849F' stroke-width='5' stroke-linecap='round'><animate attributeName='opacity' values='0.15;1;1' keyTimes='0;0.750;1' dur='6s' repeatCount='indefinite'/></line>
+</svg>

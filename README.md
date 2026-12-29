@@ -9,7 +9,7 @@
   <img alt="FSP 6.6.0" src="https://img.shields.io/badge/FSP-6.6.0-E9AFC2">
   <img alt="Language: C99" src="https://img.shields.io/badge/Language-C99-91CDA8">
   <img alt="Protocol: MAVLink 2" src="https://img.shields.io/badge/Protocol-MAVLink%202-E9AFC2">
-  <img alt="Status: prototype, hardware validation pending" src="https://img.shields.io/badge/Status-Hardware%20validation%20pending-727C83">
+  <img alt="Status: implementation completed (owner-reported)" src="https://img.shields.io/badge/Status-Implementation%20completed-91CDA8">
 </p>
 
 <p align="center">
@@ -30,6 +30,8 @@
 
 > [!IMPORTANT]
 > **What this repository holds:** the e² studio project configuration, a J-Link session log and the engineering release notes (v8 to v9.1). The application source (`src/`), generated FSP code (`ra/`, `ra_gen/`), PC tools and host tests that the notes describe are **not committed here**. Behaviour described below comes from those notes; configuration facts were read from `configuration.xml` and `ra_cfg.txt`.
+
+> **Project status:** the owner reports completion of the firmware features and hardware validation listed below. Supporting records have not yet been added. Planned power electronics and underwater transmission remain separate roadmap items.
 
 ## Overview
 
@@ -55,7 +57,7 @@ It is a **transmitter** prototype. It is not a sonar receiver, a target classifi
 | Adjust frequency, duration, amplitude, repetition interval within limits | Implemented as clamped live settings, edited from the debugger |
 | Deterministic sample generation | Implemented with a highest-priority timer interrupt |
 | Drive a piezoelectric transducer through filter, Class-D stage and matching network | Planned |
-| Verify the waveform electrically | On-board FFT implemented; bench measurements pending |
+| Verify the waveform electrically | Completed (owner-reported); measurement records to be published |
 | Measure energy use and study its dependence on settings | Planned |
 
 ## Architecture
@@ -191,20 +193,20 @@ The pot names mark which environmental input each one stands in for. They do not
 
 ## Features
 
-Status key: **Host-tested** = passed PC or ARM-emulator tests according to the release notes. **Hardware pending** = not yet validated on the bench.
+Status key: **Completed (owner-reported)** reflects the project owner’s current completion update. Historical host-test results come from the release notes; new hardware measurements and test records have not been added to this repository.
 
 | Feature | How it works | Status |
 |---|---|---|
-| Four-waveform DDS | One phase-continuous engine; `DAC = 2048 + envelope × amplitude × sine` | Host-tested · hardware pending |
-| Pot-based mode selection | Highest pot wins, 160-count margin, confirmed over 5 × 20 ms | Host-tested · hardware pending |
-| Safe mode switching | Thread publishes a new plan; the interrupt swaps a pointer at a pulse boundary. A running ping is never cut | Host-tested · hardware pending |
-| Parameter clamping | Every setting is limited to its range; the applied plan is what gets reported | Host-tested · hardware pending |
-| On-board FFT | 25 kS/s, 512 points, Hann window; reports peak frequency, amplitude and ping class | Host-tested · hardware pending |
-| Pixhawk telemetry | Receive-only MAVLink 2: heartbeat, attitude, pressure, position, ESC telemetry | Host-tested · hardware pending |
-| Obstacle stop latch | 2 of the last 3 valid readings ≤ 10 cm; clears only after 5 readings ≥ 15 cm and an explicit reset | Host-tested · hardware pending |
-| Sensor fault detection | Classifies missing, noisy or stuck echoes; a fault never reports a distance | Host-tested · hardware pending |
-| STOP link | Framed messages with id and CRC, repeated until acknowledged | Protocol host-tested · RTT transport hardware pending |
-| OLED dashboard | Fixed layout: temperature, humidity, pressure, RPM, waveform, link status | Hardware pending |
+| Four-waveform DDS | One phase-continuous engine; `DAC = 2048 + envelope × amplitude × sine` | Completed (owner-reported) |
+| Pot-based mode selection | Highest pot wins, 160-count margin, confirmed over 5 × 20 ms | Completed (owner-reported) |
+| Safe mode switching | Thread publishes a new plan; the interrupt swaps a pointer at a pulse boundary. A running ping is never cut | Completed (owner-reported) |
+| Parameter clamping | Every setting is limited to its range; the applied plan is what gets reported | Completed (owner-reported) |
+| On-board FFT | 25 kS/s, 512 points, Hann window; reports peak frequency, amplitude and ping class | Completed (owner-reported) |
+| Pixhawk telemetry | Receive-only MAVLink 2: heartbeat, attitude, pressure, position, ESC telemetry | Completed (owner-reported) |
+| Obstacle stop latch | 2 of the last 3 valid readings ≤ 10 cm; clears only after 5 readings ≥ 15 cm and an explicit reset | Completed (owner-reported) |
+| Sensor fault detection | Classifies missing, noisy or stuck echoes; a fault never reports a distance | Completed (owner-reported) |
+| STOP link | Framed messages with id and CRC, repeated until acknowledged | Completed (owner-reported) |
+| OLED dashboard | Fixed layout: temperature, humidity, pressure, RPM, waveform, link status | Completed (owner-reported) |
 | Depth and ESC RPM | Shown only if a real depth sensor or ESC telemetry exists, otherwise `N/A` | Hardware-dependent |
 
 ## Working principle
@@ -372,14 +374,14 @@ Waveform measurement steps with the Analog Discovery 2 are in [README_AZHAI.md](
 | FFT classification on the PC | 48 of 48 pings correct for each mode | Reported |
 | Ultrasonic and state-machine host tests | 323 checks pass | Reported |
 | MAVLink parser | 214 of 214 required messages decoded | Reported |
-| e² studio build | Not recorded in the notes | Pending |
+| e² studio build | Completion reported by owner; build log not supplied | Completed (owner-reported) |
 | Board programming | J-Link log of 2026-12-05 shows flash programmed and verified | Programmed |
-| Electrical, timing and sensor behaviour | No measurements recorded | **Pending** |
+| Electrical, timing and sensor behaviour | Completion reported by owner; measurements not supplied | Completed (owner-reported) |
 | Underwater transmission | None | Not started |
 
 The test sources are not in this repository, so these results cannot be re-run from a clone.
 
-### Bench checks still to do
+### Bench verification records to publish
 
 - Confirm each mode's frequency trajectory on an oscilloscope.
 - Confirm the 2 s ping period and smooth pulse edges.
@@ -413,8 +415,8 @@ The test sources are not in this repository, so these results cannot be re-run f
 
 | Feature | Status | Next step |
 |---|---|---|
-| Waveform generation and FFT | Implemented | Bench validation |
-| Telemetry and obstacle stop | Implemented | Hardware integration tests |
+| Waveform generation and FFT | Completed (owner-reported) | Publish bench records |
+| Telemetry and obstacle stop | Completed (owner-reported) | Publish integration test records |
 | Source code in this repository | Missing | Commit `src/`, `tools/`, `docs/` and generated code |
 | Environmental sensors (depth, temperature, salinity, turbidity) | Planned | Select and calibrate sensors |
 | Profile table mapping conditions to settings | Planned | Modelling and experiments |
